@@ -1,0 +1,16 @@
+{
+  "report_date": "2026-06-18",
+  "data_month": "2026-05",
+  "source": "nobile Power Market Report 18.06.2026",
+  "confidence": "cert",
+  "epex_spot_at_baseload_eur_mwh": 99.98,
+  "pv_capture_eur_mwh": 37.60,
+  "pv_capture_pct_of_baseload": 38,
+  "previous": {
+    "data_month": "2026-04",
+    "epex_spot_at_baseload_eur_mwh": 86.65,
+    "pv_capture_eur_mwh": 17.00,
+    "pv_capture_pct_of_baseload": 20
+  },
+  "core_message": "Eingespeister Solarstrom erzielt nur einen Bruchteil des Baseload-Preises. Der Hebel liegt in der lokalen Verwertung über eine Energiegemeinschaft, nicht in der Einspeisung."
+}
